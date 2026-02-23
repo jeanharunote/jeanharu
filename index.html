@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>전하루의 성장노트 | 무료 자료 다운로드</title>
+  <meta name="description" content="2026년 원하는 삶을 설계하세요. 비전 질문 25가지 & 모닝 루틴 체크리스트 무료 다운로드">
+  
+  <!-- Open Graph for Threads/Instagram -->
+  <meta property="og:title" content="전하루의 성장노트 | 무료 자료">
+  <meta property="og:description" content="2026년 원하는 삶을 설계하세요 ✨ 비전 질문 25가지 & 모닝 루틴 체크리스트">
+  <meta property="og:type" content="website">
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap');
+    body { font-family: 'Noto Sans KR', sans-serif; }
+    .gradient-text {
+      background: linear-gradient(to right, #b45309, #78350f);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+  </style>
+</head>
+<body class="bg-gradient-to-br from-amber-50 via-orange-50 to-yellow-50 min-h-screen">
+  
+  <!-- Header -->
+  <header class="pt-10 pb-6 px-5 text-center">
+    <div class="inline-block mb-3 px-4 py-1.5 bg-amber-900/10 rounded-full">
+      <span class="text-amber-800 text-sm font-medium">🎁 100% 무료 자료</span>
+    </div>
+    <h1 class="text-2xl md:text-3xl font-bold text-stone-800 mb-3 leading-tight">
+      2026년,<br>
+      <span class="gradient-text">원하는 삶</span>을 설계하세요
+    </h1>
+    <p class="text-stone-600 text-base max-w-sm mx-auto">
+      바쁜 일상 속에서도 나를 잃지 않고<br>
+      성장하고 싶은 당신을 위한 실천 도구
+    </p>
+  </header>
+
+  <!-- Channel Info -->
+  <div class="flex justify-center mb-6">
+    <a href="https://www.youtube.com/@user-harunote" target="_blank" 
+       class="flex items-center gap-3 bg-white/80 backdrop-blur px-4 py-2.5 rounded-2xl shadow-sm hover:shadow-md transition-all hover:scale-105">
+      <div class="w-11 h-11 bg-gradient-to-br from-amber-600 to-amber-800 rounded-full flex items-center justify-center text-white text-lg shadow-inner">
+        📒
+      </div>
+      <div class="text-left">
+        <p class="font-semibold text-stone-800 text-sm">전하루의 성장노트</p>
+        <p class="text-xs text-stone-500">그냥 하는 사람 되기 · YouTube →</p>
+      </div>
+    </a>
+  </div>
+
+  <!-- Quote -->
+  <div class="px-5 mb-6 max-w-lg mx-auto">
+    <div class="bg-amber-900/5 rounded-2xl p-4 border border-amber-900/10">
+      <p class="text-sm text-stone-600 italic text-center leading-relaxed">
+        "하루를 온전히 장악하는 사람은 하루의 주인이 됩니다.<br>
+        아침 딱 10분, 20분이면 됩니다."
+      </p>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="px-5 pb-6 max-w-lg mx-auto">
+    <div class="flex items-center justify-between mb-4">
+      <div>
+        <h2 class="text-base font-semibold text-stone-700 mb-0.5">무료 자료 선택</h2>
+        <p class="text-sm text-stone-500">PDF로 바로 다운로드 가능해요</p>
+      </div>
+      <button onclick="selectAll()" id="selectAllBtn" class="text-sm text-amber-700 font-medium hover:text-amber-800 transition-colors">
+        전체 선택
+      </button>
+    </div>
+
+    <!-- Resource Cards -->
+    <div class="space-y-3 mb-6">
+      <!-- Card 1 -->
+      <button onclick="toggleResource(1)" id="card1" 
+              class="w-full p-4 rounded-2xl border-2 border-stone-200 bg-white hover:border-amber-300 hover:shadow-md transition-all text-left">
+        <div class="flex items-start gap-3">
+          <div id="icon1" class="w-12 h-12 rounded-xl bg-stone-50 flex items-center justify-center text-2xl shrink-0">🎯</div>
+          <div class="flex-1 min-w-0">
+            <div class="flex items-center gap-2 mb-1">
+              <h3 class="font-bold text-stone-800 text-sm leading-tight">2026년 '원하는 삶' 질문 25가지</h3>
+              <span class="text-xs px-2 py-0.5 rounded-full bg-amber-700 text-white font-medium">BEST</span>
+            </div>
+            <p class="text-xs text-stone-500 leading-relaxed mb-1.5">건강, 재정, 관계, 일, 여가 5개 영역 × 5개 핵심질문으로 나만의 비전을 설계하세요</p>
+            <span class="text-xs text-amber-700 font-medium">비전보드 제작 전 필수!</span>
+          </div>
+          <div id="check1" class="w-6 h-6 rounded-full border-2 border-stone-300 flex items-center justify-center shrink-0 mt-1"></div>
+        </div>
+      </button>
+
+      <!-- Card 2 -->
+      <button onclick="toggleResource(2)" id="card2" 
+              class="w-full p-4 rounded-2xl border-2 border-stone-200 bg-white hover:border-amber-300 hover:shadow-md transition-all text-left">
+        <div class="flex items-start gap-3">
+          <div id="icon2" class="w-12 h-12 rounded-xl bg-stone-50 flex items-center justify-center text-2xl shrink-0">☀️</div>
+          <div class="flex-1 min-w-0">
+            <div class="flex items-center gap-2 mb-1">
+              <h3 class="font-bold text-stone-800 text-sm leading-tight">모닝 루틴 30일 체크리스트</h3>
+              <span class="text-xs px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 font-medium">NEW</span>
+            </div>
+            <p class="text-xs text-stone-500 leading-relaxed mb-1.5">작은 성취가 모여 단단한 내가 되는 4주간의 여정, 매일 아침을 장악하세요</p>
+            <span class="text-xs text-amber-700 font-medium">감사일기 + 회고 포함</span>
+          </div>
+          <div id="check2" class="w-6 h-6 rounded-full border-2 border-stone-300 flex items-center justify-center shrink-0 mt-1"></div>
+        </div>
+      </button>
+    </div>
+
+    <!-- CTA Button -->
+    <button onclick="openModal()" id="ctaBtn" disabled
+            class="w-full py-4 rounded-2xl font-bold text-lg transition-all duration-300 shadow-lg bg-stone-200 text-stone-400 cursor-not-allowed">
+      자료를 선택해주세요
+    </button>
+
+    <!-- Benefits -->
+    <div class="mt-6 bg-white rounded-2xl p-4 border border-stone-100">
+      <p class="text-sm font-semibold text-stone-700 mb-3">📌 이런 분께 추천해요</p>
+      <div class="space-y-2">
+        <div class="flex items-start gap-2">
+          <span class="text-amber-700 mt-0.5">✓</span>
+          <span class="text-sm text-stone-600">새해 목표만 세우고 작심삼일로 끝나는 분</span>
+        </div>
+        <div class="flex items-start gap-2">
+          <span class="text-amber-700 mt-0.5">✓</span>
+          <span class="text-sm text-stone-600">아침마다 알람과 싸우다 지치는 분</span>
+        </div>
+        <div class="flex items-start gap-2">
+          <span class="text-amber-700 mt-0.5">✓</span>
+          <span class="text-sm text-stone-600">나만의 루틴을 만들고 싶은 분</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Trust -->
+    <div class="mt-6 text-center">
+      <p class="text-xs text-stone-400 mb-2">전하루와 함께 성장하는 사람들</p>
+      <div class="flex justify-center gap-6 text-xs text-stone-500">
+        <div class="flex items-center gap-1">
+          <span class="text-amber-700">♥</span>
+          <span>YouTube 구독자</span>
+        </div>
+        <div class="flex items-center gap-1">
+          <span class="text-amber-700">✓</span>
+          <span>66일 챌린지 진행중</span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="text-center pb-8 px-5">
+    <div class="mb-3">
+      <a href="https://www.youtube.com/@user-harunote" target="_blank" class="text-xs text-amber-700 hover:text-amber-800 font-medium">
+        📺 유튜브에서 더 많은 콘텐츠 보기 →
+      </a>
+    </div>
+    <p class="text-xs text-stone-400">© 2025 전하루의 성장노트 · 그냥 하는 사람 되기</p>
+  </footer>
+
+  <!-- Modal -->
+  <div id="modal" class="fixed inset-0 bg-black/50 flex items-center justify-center p-5 z-50 hidden" onclick="closeModal()">
+    <div class="bg-white rounded-3xl p-6 max-w-sm w-full shadow-2xl" onclick="event.stopPropagation()">
+      <div class="text-center mb-5">
+        <div class="w-16 h-16 bg-gradient-to-br from-amber-500 to-amber-700 rounded-full flex items-center justify-center mx-auto mb-4 shadow-lg">
+          <span class="text-3xl">💬</span>
+        </div>
+        <h3 class="text-xl font-bold text-stone-800 mb-2">
+          카카오톡 오픈채팅에서<br>자료를 받아가세요!
+        </h3>
+        <p class="text-stone-500 text-sm">
+          오픈채팅방에 입장하시면<br>PDF 파일을 바로 다운로드할 수 있어요
+        </p>
+      </div>
+
+      <!-- Password -->
+      <div class="bg-amber-50 rounded-2xl p-4 mb-5 border border-amber-200">
+        <p class="text-sm text-amber-800 mb-2 font-semibold">🔐 입장 암호</p>
+        <div class="bg-white rounded-xl px-4 py-3 flex items-center justify-between border border-amber-200">
+          <span class="text-2xl font-bold text-stone-800 tracking-widest">routine</span>
+          <button onclick="copyPassword()" id="copyBtn" class="text-sm font-semibold px-3 py-1 rounded-lg bg-amber-100 text-amber-700 hover:bg-amber-200 transition-all">
+            복사
+          </button>
+        </div>
+      </div>
+
+      <!-- Selected Items -->
+      <div class="mb-5">
+        <p class="text-sm text-stone-500 mb-2">선택한 자료</p>
+        <div id="selectedList" class="space-y-2"></div>
+      </div>
+
+      <!-- Buttons -->
+      <div class="space-y-3">
+        <a href="https://bit.ly/3NP0kmY" target="_blank"
+           class="w-full py-4 bg-gradient-to-r from-amber-500 to-yellow-500 hover:from-amber-600 hover:to-yellow-600 text-stone-900 rounded-2xl font-bold text-lg transition-all flex items-center justify-center gap-2 shadow-lg hover:shadow-xl">
+          <span>💬</span>
+          카카오톡 입장하기
+        </a>
+        <button onclick="closeModal()" class="w-full py-3 text-stone-500 hover:text-stone-700 font-medium transition-all text-sm">
+          닫기
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let selected = [];
+    const resources = [
+      { id: 1, title: "2026년 '원하는 삶' 질문 25가지", icon: "🎯" },
+      { id: 2, title: "모닝 루틴 30일 체크리스트", icon: "☀️" }
+    ];
+
+    function toggleResource(id) {
+      if (selected.includes(id)) {
+        selected = selected.filter(x => x !== id);
+      } else {
+        selected.push(id);
+      }
+      updateUI();
+    }
+
+    function selectAll() {
+      if (selected.length === 2) {
+        selected = [];
+      } else {
+        selected = [1, 2];
+      }
+      updateUI();
+    }
+
+    function updateUI() {
+      // Update cards
+      [1, 2].forEach(id => {
+        const card = document.getElementById('card' + id);
+        const icon = document.getElementById('icon' + id);
+        const check = document.getElementById('check' + id);
+        
+        if (selected.includes(id)) {
+          card.className = 'w-full p-4 rounded-2xl border-2 border-amber-700 bg-amber-50 shadow-lg transition-all text-left';
+          icon.className = 'w-12 h-12 rounded-xl bg-amber-100 flex items-center justify-center text-2xl shrink-0';
+          check.className = 'w-6 h-6 rounded-full border-2 border-amber-700 bg-amber-700 flex items-center justify-center shrink-0 mt-1';
+          check.innerHTML = '<svg class="w-4 h-4 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>';
+        } else {
+          card.className = 'w-full p-4 rounded-2xl border-2 border-stone-200 bg-white hover:border-amber-300 hover:shadow-md transition-all text-left';
+          icon.className = 'w-12 h-12 rounded-xl bg-stone-50 flex items-center justify-center text-2xl shrink-0';
+          check.className = 'w-6 h-6 rounded-full border-2 border-stone-300 flex items-center justify-center shrink-0 mt-1';
+          check.innerHTML = '';
+        }
+      });
+
+      // Update CTA button
+      const cta = document.getElementById('ctaBtn');
+      if (selected.length > 0) {
+        cta.disabled = false;
+        cta.className = 'w-full py-4 rounded-2xl font-bold text-lg transition-all duration-300 shadow-lg bg-gradient-to-r from-amber-700 to-amber-800 text-white hover:shadow-xl hover:scale-[1.02] active:scale-[0.98]';
+        cta.textContent = selected.length + '개 자료 무료로 받기';
+      } else {
+        cta.disabled = true;
+        cta.className = 'w-full py-4 rounded-2xl font-bold text-lg transition-all duration-300 shadow-lg bg-stone-200 text-stone-400 cursor-not-allowed';
+        cta.textContent = '자료를 선택해주세요';
+      }
+
+      // Update select all button
+      const selectAllBtn = document.getElementById('selectAllBtn');
+      selectAllBtn.textContent = selected.length === 2 ? '선택 해제' : '전체 선택';
+    }
+
+    function openModal() {
+      if (selected.length === 0) return;
+      
+      // Update selected list
+      const list = document.getElementById('selectedList');
+      list.innerHTML = selected.map(id => {
+        const r = resources.find(x => x.id === id);
+        return `<div class="flex items-center gap-2 bg-stone-50 px-3 py-2 rounded-lg">
+          <span class="text-lg">${r.icon}</span>
+          <span class="text-sm text-stone-700 font-medium">${r.title}</span>
+        </div>`;
+      }).join('');
+      
+      document.getElementById('modal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      document.getElementById('modal').classList.add('hidden');
+      document.body.style.overflow = 'auto';
+    }
+
+    function copyPassword() {
+      navigator.clipboard.writeText('routine');
+      const btn = document.getElementById('copyBtn');
+      btn.textContent = '✓ 복사됨';
+      btn.className = 'text-sm font-semibold px-3 py-1 rounded-lg bg-green-100 text-green-700 transition-all';
+      setTimeout(() => {
+        btn.textContent = '복사';
+        btn.className = 'text-sm font-semibold px-3 py-1 rounded-lg bg-amber-100 text-amber-700 hover:bg-amber-200 transition-all';
+      }, 2000);
+    }
+  </script>
+</body>
+</html>
